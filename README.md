@@ -1,10 +1,13 @@
-# 💎 Shaya Earn Network
+# 👀 Shaya Earn Network
 
 **Earn Free TRX, USDT & XRP With 11 Telegram Bots**
 
 Watch ads, play quiz, games, lotto, crash, pirates, oracle & miner. No investment. Pick a bot, press `/start`, and start earning today.
 
-🌐 **Website:** https://mnelisimaseko454-boop.github.io/shaya-earn-network/  
+🌐 **Website:** https://shayaearnnetworkza.github.io/shaya-earn-network/  
+🏢 **Business Page:** https://shayaearnnetworkza.github.io/shaya-earn-network/business.html  
+👀 **Main Bot:** https://t.me/ShayaWatchAllBot  
+🌐 **Browser App:** https://shayawatchall.onrender.com  
 📢 **Channel:** https://t.me/ShayaEarnNetwork  
 🇿🇦 **Made in South Africa**
 
@@ -16,12 +19,12 @@ Watch ads, play quiz, games, lotto, crash, pirates, oracle & miner. No investmen
 
 ## 🤖 All 11 Bots & Their Purpose
 
-### 💎 Watch & Earn Bots
+### 👀 Watch & Earn Bots
 | Bot | Purpose | Link |
 |---|---|---|
-| 💎 **CashWatch** | **Main Bot.** Watch ads +5 Coins, invite friends +10 Coins, 20 Coins welcome bonus. Withdraw 5,000 Coins = 5 TRX / 0.5 USDT. | [@CashWatchEarnBot](https://t.me/CashWatchEarnBot) |
+| 👀 **ShayaWatchAll** | **Main Bot.** Watch all ads in one place. Quiz, tasks, spin, check-in, offerwall and YouTube. Stack earnings in one bot. Also available in browser, no Telegram needed. | [@ShayaWatchAllBot](https://t.me/ShayaWatchAllBot) / [Browser](https://shayawatchall.onrender.com) |
+| 💎 **CashWatch** | Watch ads +5 Coins, invite friends +10 Coins, 20 Coins welcome bonus. Withdraw 5,000 Coins = 5 TRX / 0.5 USDT. | [@CashWatchEarnBot](https://t.me/CashWatchEarnBot) |
 | 🌍 **CashFreeWorld** | Watch ads and earn free cash worldwide. Same earning system as CashWatch, for international users. | [@CashFreeWorldBot](https://t.me/CashFreeWorldBot) |
-| 👀 **ShayaWatchAll** | Watch all ads in one place. Quiz, tasks, spin, check-in, offerwall and YouTube. Stack earnings in one bot. | [@ShayaWatchAllBot](https://t.me/ShayaWatchAllBot) |
 | 🇺🇸 **ShayaWatchUSA** | Watch USA ads with higher ad fill. Built for USA traffic and users who get more US ads. | [@ShayaWatchUSAEarnBot](https://t.me/ShayaWatchUSAEarnBot) |
 | 🏠 **ShayaEarn** | **Main Hub Bot.** Start here if you are new. Gateway to the Shaya Earn Network. | [@ShayaEarnBot](https://t.me/ShayaEarnBot) |
 
@@ -45,8 +48,8 @@ Watch ads, play quiz, games, lotto, crash, pirates, oracle & miner. No investmen
 
 ## 🚀 How It Works
 
-1. **Pick a Bot** — Tap any bot link above
-2. **Press /start** — Open it in Telegram
+1. **Pick a Bot** — Start with ShayaWatchAll on Telegram or Browser
+2. **Press /start** — Open it in Telegram, or open the Browser App
 3. **Earn Coins** — Watch ads, answer quiz, or play games
 4. **Invite Friends** — Share your referral link and earn for every friend
 5. **Withdraw** — Reach the minimum, send your TRON / XRP wallet, get paid within 24 hours
@@ -73,7 +76,7 @@ Yes. No deposit needed.
 Yes. Use all of them to earn more. One account per bot per person.
 
 **Why do ads not load sometimes?**  
-Ad fill depends on your country and time of day. Wait 1 minute and try again inside Telegram, not in a browser.
+Ad fill depends on your country and time of day. Wait 1 minute and try again inside Telegram.
 
 **When do I get paid?**  
 Within 24 hours after you send a valid wallet address.
@@ -100,9 +103,11 @@ Contact: https://t.me/ShayaEarnNetwork
 
 ## 🔗 Official Links
 
-- 🌐 Website: https://mnelisimaseko454-boop.github.io/shaya-earn-network/
+- 🌐 Website: https://shayaearnnetworkza.github.io/shaya-earn-network/
+- 🏢 Business Page: https://shayaearnnetworkza.github.io/shaya-earn-network/business.html
+- 👀 Main Bot: https://t.me/ShayaWatchAllBot
+- 🌐 Browser App: https://shayawatchall.onrender.com
 - 📢 Channel: https://t.me/ShayaEarnNetwork
-- 💎 Main Bot: https://t.me/CashWatchEarnBot
 - 🏠 Hub Bot: https://t.me/ShayaEarnBot
 
 ---
