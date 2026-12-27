@@ -2,20 +2,21 @@
 
 **Earn Free TRX, USDT & XRP With 11 Telegram Bots + Free Apps**
 
-Watch ads, play quiz, games, lotto, crash, pirates, oracle & miner. No investment. Pick a bot, press `/start`, and start earning today. Plus free apps like Shaya Convert for PDF, image, crop and QR tools.
+Watch ads, play quiz, games, lotto, crash, pirates, oracle & miner. No investment. Pick a bot, press `/start`, and start earning today. Plus free apps like Shaya Convert for PDF, image, crop and QR tools, and Shaya Audio for video to MP3.
 
 🌐 **Website:** https://shayaearnnetworkza.github.io/shaya-earn-network/  
 🏢 **Business Page:** https://shayaearnnetworkza.github.io/shaya-earn-network/business.html  
 👀 **Main Bot:** https://t.me/ShayaWatchAllBot  
 🌐 **Browser App:** https://shayawatchall.onrender.com  
 📄 **Shaya Convert App:** https://shayaearnnetworkza.github.io/shaya-convert/  
+🎧 **Shaya Audio App:** https://shayaearnnetworkza.github.io/shaya-audio/  
 📢 **Channel:** https://t.me/ShayaEarnNetwork  
 🇿🇦 **Made in South Africa**
 
-![Status](https://img.shields.io/badge/Status-LIVE-brightgreen)
-![Bots](https://img.shields.io/badge/Bots-11-gold)
-![Apps](https://img.shields.io/badge/Apps-2-blue)
-![Payout](https://img.shields.io/badge/Payout-TRX%20%7C%20USDT%20%7C%20XRP-blue)
+[Status](https://img.shields.io/badge/Status-LIVE-brightgreen)
+[Bots](https://img.shields.io/badge/Bots-11-gold)
+[Apps](https://img.shields.io/badge/Apps-3-blue)
+[Payout](https://img.shields.io/badge/Payout-TRX%20%7C%20USDT%20%7C%20XRP-blue)
 
 ---
 
@@ -25,11 +26,12 @@ Free browser apps by Shaya Earn Network. No Play Store needed. Open, install to 
 
 | App | Purpose | Link |
 |---|---|---|
-| 📄 **Shaya Convert** | **New.** Free file converter: JPG, PNG, WEBP, crop image, images to PDF, PDF to images, merge PDFs, compress, resize and QR generator. Private, files are processed in your browser and are not uploaded. Install as PWA app. | [Open App](https://shayaearnnetworkza.github.io/shaya-convert/) |
+| 📄 **Shaya Convert** | Free file converter: JPG, PNG, WEBP, crop image, images to PDF, PDF to images, merge PDFs, compress, resize and QR generator. Private, files are processed in your browser and are not uploaded. Install as PWA app. | [Open App](https://shayaearnnetworkza.github.io/shaya-convert/) |
+| 🎧 **Shaya Audio** | **New.** Free video to MP3 converter: audio convert MP3, WAV, M4A, OGG, trim audio and compress audio for WhatsApp. Private, files are processed in your browser and are not uploaded. Install as PWA app. | [Open App](https://shayaearnnetworkza.github.io/shaya-audio/) |
 | 👀 **ShayaWatchAll App** | Main rewards app in browser: watch ads, quiz, tasks, spin, daily check-in and offerwall. Earn TRX, USDT and XRP, no Telegram needed. | [Open App](https://shayawatchall.onrender.com) |
 | 🚀 **More Shaya Apps** | More free tools and rewards apps coming soon. Join channel for launch updates. | [@ShayaEarnNetwork](https://t.me/ShayaEarnNetwork) |
 
-> **Total: 2 Apps** — Shaya Convert + ShayaWatchAll Browser App.
+> **Total: 3 Apps** — Shaya Convert + Shaya Audio + ShayaWatchAll Browser App.
 
 ---
 
@@ -64,7 +66,7 @@ Free browser apps by Shaya Earn Network. No Play Store needed. Open, install to 
 
 ## 🚀 How It Works
 
-1. **Pick a Bot or App** — Start with ShayaWatchAll on Telegram or Browser, or open Shaya Convert for free file tools
+1. **Pick a Bot or App** — Start with ShayaWatchAll on Telegram or Browser, Shaya Convert for free file tools, or Shaya Audio for video to MP3
 2. **Press /start** — Open it in Telegram, or open the Browser App
 3. **Earn Coins** — Watch ads, answer quiz, or play games
 4. **Invite Friends** — Share your referral link and earn for every friend
@@ -94,7 +96,10 @@ Yes. Use all of them to earn more. One account per bot per person.
 **What is Shaya Convert?**  
 Shaya Convert is our free file converter app for PDF, images, crop and QR codes: https://shayaearnnetworkza.github.io/shaya-convert/
 
-**Are my files uploaded on Shaya Convert?**  
+**What is Shaya Audio?**  
+Shaya Audio is our free video to MP3 and audio converter app. Trim, compress and convert audio: https://shayaearnnetworkza.github.io/shaya-audio/
+
+**Are my files uploaded on Shaya Convert / Shaya Audio?**  
 No. Files are processed in your browser and are not uploaded to a server.
 
 **Why do ads not load sometimes?**  
@@ -119,7 +124,8 @@ Contact: https://t.me/ShayaEarnNetwork
 - Fake referrals, bots, or ad abuse = ban with no payout
 - Earnings depend on ads, games, and referrals — not guaranteed
 - We collect: Telegram ID, username, coins, referrals, and wallet address on withdraw
-- Shaya Convert processes files in your browser and does not upload them
+- Shaya Convert and Shaya Audio process files in your browser and do not upload them
+- Only convert content you own or have permission to use
 - We do **NOT** collect passwords, phone numbers, private messages, or bank details
 
 ---
@@ -131,9 +137,10 @@ Contact: https://t.me/ShayaEarnNetwork
 - 👀 Main Bot: https://t.me/ShayaWatchAllBot
 - 🌐 Browser App: https://shayawatchall.onrender.com
 - 📄 Shaya Convert App: https://shayaearnnetworkza.github.io/shaya-convert/
+- 🎧 Shaya Audio App: https://shayaearnnetworkza.github.io/shaya-audio/
 - 📢 Channel: https://t.me/ShayaEarnNetwork
 - 🏠 Hub Bot: https://t.me/ShayaEarnBot
 
 ---
 
-© 2026 Shaya Earn Network • 11 Bots • 2 Apps • Made in South Africa 🇿🇦
+© 2026 Shaya Earn Network • 11 Bots • 3 Apps • Made in South Africa 🇿🇦
