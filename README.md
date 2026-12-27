@@ -1,19 +1,35 @@
 # 👀 Shaya Earn Network
 
-**Earn Free TRX, USDT & XRP With 11 Telegram Bots**
+**Earn Free TRX, USDT & XRP With 11 Telegram Bots + Free Apps**
 
-Watch ads, play quiz, games, lotto, crash, pirates, oracle & miner. No investment. Pick a bot, press `/start`, and start earning today.
+Watch ads, play quiz, games, lotto, crash, pirates, oracle & miner. No investment. Pick a bot, press `/start`, and start earning today. Plus free apps like Shaya Convert for PDF, image, crop and QR tools.
 
 🌐 **Website:** https://shayaearnnetworkza.github.io/shaya-earn-network/  
 🏢 **Business Page:** https://shayaearnnetworkza.github.io/shaya-earn-network/business.html  
 👀 **Main Bot:** https://t.me/ShayaWatchAllBot  
 🌐 **Browser App:** https://shayawatchall.onrender.com  
+📄 **Shaya Convert App:** https://shayaearnnetworkza.github.io/shaya-convert/  
 📢 **Channel:** https://t.me/ShayaEarnNetwork  
 🇿🇦 **Made in South Africa**
 
 ![Status](https://img.shields.io/badge/Status-LIVE-brightgreen)
 ![Bots](https://img.shields.io/badge/Bots-11-gold)
+![Apps](https://img.shields.io/badge/Apps-2-blue)
 ![Payout](https://img.shields.io/badge/Payout-TRX%20%7C%20USDT%20%7C%20XRP-blue)
+
+---
+
+## 📱 Our Apps
+
+Free browser apps by Shaya Earn Network. No Play Store needed. Open, install to home screen, and use like a normal app.
+
+| App | Purpose | Link |
+|---|---|---|
+| 📄 **Shaya Convert** | **New.** Free file converter: JPG, PNG, WEBP, crop image, images to PDF, PDF to images, merge PDFs, compress, resize and QR generator. Private, files are processed in your browser and are not uploaded. Install as PWA app. | [Open App](https://shayaearnnetworkza.github.io/shaya-convert/) |
+| 👀 **ShayaWatchAll App** | Main rewards app in browser: watch ads, quiz, tasks, spin, daily check-in and offerwall. Earn TRX, USDT and XRP, no Telegram needed. | [Open App](https://shayawatchall.onrender.com) |
+| 🚀 **More Shaya Apps** | More free tools and rewards apps coming soon. Join channel for launch updates. | [@ShayaEarnNetwork](https://t.me/ShayaEarnNetwork) |
+
+> **Total: 2 Apps** — Shaya Convert + ShayaWatchAll Browser App.
 
 ---
 
@@ -48,7 +64,7 @@ Watch ads, play quiz, games, lotto, crash, pirates, oracle & miner. No investmen
 
 ## 🚀 How It Works
 
-1. **Pick a Bot** — Start with ShayaWatchAll on Telegram or Browser
+1. **Pick a Bot or App** — Start with ShayaWatchAll on Telegram or Browser, or open Shaya Convert for free file tools
 2. **Press /start** — Open it in Telegram, or open the Browser App
 3. **Earn Coins** — Watch ads, answer quiz, or play games
 4. **Invite Friends** — Share your referral link and earn for every friend
@@ -75,6 +91,12 @@ Yes. No deposit needed.
 **Can I use all 11 bots?**  
 Yes. Use all of them to earn more. One account per bot per person.
 
+**What is Shaya Convert?**  
+Shaya Convert is our free file converter app for PDF, images, crop and QR codes: https://shayaearnnetworkza.github.io/shaya-convert/
+
+**Are my files uploaded on Shaya Convert?**  
+No. Files are processed in your browser and are not uploaded to a server.
+
 **Why do ads not load sometimes?**  
 Ad fill depends on your country and time of day. Wait 1 minute and try again inside Telegram.
 
@@ -85,7 +107,7 @@ Within 24 hours after you send a valid wallet address.
 
 ## 📢 Advertise With Us
 
-Reach earners in South Africa and worldwide across 11 Telegram bots.  
+Reach earners in South Africa and worldwide across 11 Telegram bots, our website and free apps.  
 Contact: https://t.me/ShayaEarnNetwork
 
 ---
@@ -97,6 +119,7 @@ Contact: https://t.me/ShayaEarnNetwork
 - Fake referrals, bots, or ad abuse = ban with no payout
 - Earnings depend on ads, games, and referrals — not guaranteed
 - We collect: Telegram ID, username, coins, referrals, and wallet address on withdraw
+- Shaya Convert processes files in your browser and does not upload them
 - We do **NOT** collect passwords, phone numbers, private messages, or bank details
 
 ---
@@ -107,9 +130,10 @@ Contact: https://t.me/ShayaEarnNetwork
 - 🏢 Business Page: https://shayaearnnetworkza.github.io/shaya-earn-network/business.html
 - 👀 Main Bot: https://t.me/ShayaWatchAllBot
 - 🌐 Browser App: https://shayawatchall.onrender.com
+- 📄 Shaya Convert App: https://shayaearnnetworkza.github.io/shaya-convert/
 - 📢 Channel: https://t.me/ShayaEarnNetwork
 - 🏠 Hub Bot: https://t.me/ShayaEarnBot
 
 ---
 
-© 2026 Shaya Earn Network • 11 Bots • Made in South Africa 🇿🇦
+© 2026 Shaya Earn Network • 11 Bots • 2 Apps • Made in South Africa 🇿🇦
