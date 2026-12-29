@@ -1,6 +1,6 @@
 # 👀 Shaya Earn Network
 
-**Earn Free TRX, USDT & XRP With 11 Telegram Bots + Free Apps**
+**Earn Free TRX, USDT & XRP With Telegram Bots + Free Apps**
 
 Watch ads, play quiz, games, lotto, crash, pirates, oracle & miner. No investment. Pick a bot, press `/start`, and start earning today. Plus free apps like Shaya Convert for PDF, image, crop and QR tools, and Shaya Audio for video to MP3.
 
